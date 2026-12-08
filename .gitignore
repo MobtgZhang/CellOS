@@ -37,3 +37,36 @@
 #*.[pP][oO][tT][mM]
 #*.[pP][pP][sS]
 #*.[pP][pP][sS][mM]
+
+# ---- CellOS: internal notes, tooling and generated artifacts ----
+
+# Original idea notes and local upload helper (source code only is published)
+idea_cellos.md
+push.ps1
+
+# Assistant/memory workspace data
+.workbuddy-ai/
+
+# Temporary probe workbooks and sources
+_probe.bas
+_probe.xlsm
+_probe3.xlsm
+
+# Build logs
+build_run.log
+
+# Diagnostic / one-off scripts (build.py is the only published tool)
+tools/bisect_fs_run.py
+tools/diag_compile.py
+tools/encode_sources.py
+tools/fs_bounds.txt
+tools/inspect_shapes.py
+tools/preview_desktop.py
+tools/translate_en.py
+tools/verify_restore.py
+
+# Generated workbook and screenshot artifacts in dist/
+dist/
+
+# Intermediate wallpaper source; only assets/wallpaper.png is published
+assets/A_premium_macOS_style_desktop__2026-12-07T14-33-04.png
