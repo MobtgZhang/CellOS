@@ -1,0 +1,32 @@
+Public Result As String
+
+Private Sub UserForm_Initialize()
+    On Error Resume Next
+    Me.StartUpPosition = 0
+    Me.Left = 420
+    Me.Top = 220
+    Me.txtInput.Font.Name = "Segoe UI"
+    Me.txtInput.Font.Size = 11
+    Me.lblPrompt.Font.Name = "Segoe UI"
+    Me.lblPrompt.Font.Size = 11
+    Me.btnOK.Font.Name = "Segoe UI"
+    Me.btnCancel.Font.Name = "Segoe UI"
+    On Error GoTo 0
+End Sub
+
+Private Sub btnOK_Click()
+    Result = Me.txtInput.Text
+    Me.Hide
+End Sub
+
+Private Sub btnCancel_Click()
+    Result = ""
+    Me.Hide
+End Sub
+
+Private Sub UserForm_QueryClose(Cancel As Integer, CloseMode As Integer)
+    If CloseMode = 0 Then
+        Cancel = True
+        btnCancel_Click
+    End If
+End Sub

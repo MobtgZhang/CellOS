@@ -1,0 +1,17 @@
+Option Explicit
+
+Private Sub Workbook_Open()
+    On Error Resume Next
+    Boot
+    On Error GoTo 0
+End Sub
+
+Private Sub Workbook_BeforeClose(Cancel As Boolean)
+    On Error Resume Next
+    If gBooted Then Shutdown
+    StopClock
+    StopResizeWatch
+    ClearKeys
+    ClearUI
+    On Error GoTo 0
+End Sub
